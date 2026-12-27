@@ -48,6 +48,10 @@
 <img src="https://skillicons.dev/icons?i=flutter,dart,react,nextjs,ts,js,html,css,nodejs,python,fastapi,php,postgres,mysql,redis,supabase,firebase,git&perline=9" alt="Tech stack" />
 </div>
 
+## 🐍 Contributions
+
+<img src="https://raw.githubusercontent.com/tolgaolgunsoy1/tolgaolgunsoy1/output/github-snake.svg" width="100%" alt="Contribution snake" />
+
 ## 💼 Experience
 
 | Period | Role | Organization | Highlights |
