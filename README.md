@@ -23,9 +23,80 @@
 
 <br>
 
-<div align="center">
+## ⚡ Arsenal & Tech Stack
 
-```text
-╔══════════════════════════════════════════════════════════════════════════════╗
-║  MIS Vision  ×  Mobile & Full-Stack  ×  AI Automation  ×  IT & Security     ║
-╚══════════════════════════════════════════════════════════════════════════════╝
+<table>
+  <tr>
+    <td valign="top" width="25%">
+      <h3>📱 Mobile &amp; UI</h3>
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" /><br>
+      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" /><br>
+      <code>Clean Architecture</code><br>
+      <code>BLoC Pattern</code><br>
+      <code>HTML5</code> <code>CSS3</code>
+    </td>
+    <td valign="top" width="25%">
+      <h3>⚙️ Backend &amp; Data</h3>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" /><br>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /><br>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /><br>
+      <code>REST API</code> <code>WebSockets</code>
+    </td>
+    <td valign="top" width="25%">
+      <h3>🤖 Cloud &amp; AI</h3>
+      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" /><br>
+      <code>Auth · Firestore · FCM</code><br>
+      <code>Cloud Functions</code><br>
+      <code>LLM Integrations</code><br>
+      <code>Data Extraction</code>
+    </td>
+    <td valign="top" width="25%">
+      <h3>🛡️ Ops &amp; Security</h3>
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" /><br>
+      <code>Tier-1 (L1) Support</code><br>
+      <code>Hardware &amp; Network</code><br>
+      <code>SOP Documentation</code><br>
+      <code>Pentesting Basics</code>
+    </td>
+  </tr>
+</table>
+
+## 💼 Experience Timeline
+
+| Period | Role | Organization | Key Execution |
+| :--- | :--- | :--- | :--- |
+| **Jul – Aug 2025** | IT Intern | **ZF Group (ZF Sachs)** | L1 support, hardware/network maintenance, asset inventory, SOPs |
+| **Jun 2023 – Aug 2026** | PR &amp; Admin Support Assistant | **Istanbul Topkapı University** | Operations, call/registration workflows, event logistics, IT triage |
+
+## 🏆 Credentials, Field &amp; Community
+
+<details open>
+  <summary><b>🔐 Cybersecurity Certifications</b></summary>
+  <br>
+  <ul>
+    <li><b>Pentesting</b> — Turkcell Geleceği Yazanlar</li>
+    <li><b>Cybersecurity Fundamentals</b> — IBM</li>
+    <li><b>Introduction to Cybersecurity</b> — Cisco · BTK Academy · Turkcell Geleceği Yazanlar</li>
+  </ul>
+</details>
+
+<details open>
+  <summary><b>🚑 Volunteering &amp; Civic Impact</b></summary>
+  <br>
+  <ul>
+    <li><b>AFAD</b> · <b>Yeşilay</b> · <b>Tulpars Civil Defense &amp; Search/Rescue</b></li>
+    <li><b>Cemre Foundation</b> · <b>Ministry of Youth and Sports (Başakşehir Youth Services)</b></li>
+  </ul>
+</details>
+
+## 📈 Activity Graph
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tolgaolgunsoy1&theme=tokyo-night&hide_border=true" width="100%" alt="Activity Graph" />
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,50:3B0764,100:050816&height=6&section=footer" width="100%" alt="Neon Divider" />
+  <br>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,55:3B0764,100:050816&height=120&section=footer" width="100%" alt="Footer Wave" />
+</div>
