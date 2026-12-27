@@ -6,12 +6,22 @@
 
 **Senior MIS (English) Student @ Istanbul Topkapı University**
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0891B2?style=for-the-badge)](https://tolgaolgunsoy1.github.io)
+[![Portfolio](https://img.shields.io/badge/My_Portfolio-0891B2?style=for-the-badge)](https://tolgaolgunsoy1.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/tolga-olgunsoy)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tolgaolgunsoy575@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/toolllga)
 
 </div>
+
+## 👨‍💻 About Me
+
+```yaml
+name: Tolga Olgunsoy
+studying: Management Information Systems (English)
+building: [IT management tools, mobile apps, AI-assisted automation]
+strengths: [setup, debugging, L1 support, SOP documentation]
+beyond_code: [search & rescue, volunteering]
+```
 
 ## 🚀 Featured Projects
 
