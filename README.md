@@ -3,7 +3,7 @@
 `MIS (English) Senior @ Istanbul Topkapı University` · `Flutter & Full-Stack` · `AI & Automation` · `IT & Cybersecurity`
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tolga-olgunsoy)
-[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white&borderColor=38BDF8)](https://github.com/tolgaolgunsoy1)
+[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tolgaolgunsoy1)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tolgaolgunsoy575@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/toolllga)
 
