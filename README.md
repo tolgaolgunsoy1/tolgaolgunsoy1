@@ -22,7 +22,7 @@
 <table>
   <tr>
     <td valign="top" width="25%">
-      <strong>Mobile & UI</strong><br><br>
+      <strong>Mobile &amp; UI</strong><br><br>
       Flutter<br>
       Dart<br>
       Clean Architecture<br>
@@ -61,35 +61,14 @@
 | Period | Role | Organization | Focus |
 | :--- | :--- | :--- | :--- |
 | Jul – Aug 2025 | IT Intern | ZF Group (ZF Sachs) | L1 support, hardware/network maintenance, asset inventory, SOPs |
-| Jun 2023 – Aug 2026 | PR &amp; Admin Support Assistant | Istanbul Topkapı University | Operations, call/registration workflows, logistics, IT triage |
+| Jun 2023 – Aug 2026 | PR &amp; Admin Support Assistant | Istanbul Topkapı University | Operations, call/registration workflows, logistics, IT triage |[cite: 2]
 
 ## Certifications &amp; Community
 
 - **Security:** Pentesting (Turkcell Geleceği Yazanlar) · Cybersecurity Fundamentals (IBM) · Intro to Cybersecurity (Cisco, BTK Academy, Turkcell)
-- **Volunteering:** AFAD · Yeşilay · Tulpars Civil Defense &amp; Search/Rescue · Cemre Foundation · Ministry of Youth and Sports
+- **Volunteering:** AFAD · Yeşilay · Tulpars Civil Defense &amp; Search/Rescue · Cemre Foundation · Ministry of Youth and Sports[cite: 2]
 
 ## GitHub Metrics
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=tolgaolgunsoy1&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E&icon_color=58A6FF">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=tolgaolgunsoy1&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=1F2328&text_color=57606A&icon_color=0969DA">
-  <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=tolgaolgunsoy1&show_icons=true&hide_border=true">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=tolgaolgunsoy1&layout=compact&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=tolgaolgunsoy1&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=1F2328&text_color=57606A">
-  <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tolgaolgunsoy1&layout=compact&hide_border=true">
-</picture>
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://nirzak-streak-stats.vercel.app/?user=tolgaolgunsoy1&hide_border=true&background=0D1117&ring=58A6FF&fire=FF7B72&currStreakLabel=E6EDF3">
-  <source media="(prefers-color-scheme: light)" srcset="https://nirzak-streak-stats.vercel.app/?user=tolgaolgunsoy1&hide_border=true&background=FFFFFF&ring=0969DA&fire=CF222E&currStreakLabel=1F2328">
-  <img alt="GitHub Streak" src="https://nirzak-streak-stats.vercel.app/?user=tolgaolgunsoy1&hide_border=true">
-</picture>
-
-</div>
+- **Profile &amp; Repositories:** [github.com/tolgaolgunsoy1](https://github.com/tolgaolgunsoy1)
+- **Activity Overview:** [Contribution Graph &amp; Overview](https://github.com/tolgaolgunsoy1?tab=overview)
